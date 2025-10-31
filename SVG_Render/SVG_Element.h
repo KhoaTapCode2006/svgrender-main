@@ -8,8 +8,10 @@ class SVG_Element {
     private:
         string id;
         float opacity;
-        string fill;
+        Color fill;
+        Color stroke;
     public:
+    void 
         SVG_Element() {
             cout << "SVG_Element created." << endl;
         }
